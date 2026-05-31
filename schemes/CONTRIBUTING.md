@@ -72,7 +72,7 @@ prompt.
 
     Or
     - in MATLAB GUI, undock the Editor panel
-    - move tabs to bottom, if more than one file is being editted
+    - move tabs to bottom, if more than one file is being edited
 
     Also, make sure the MATLAB toolstrip is visible on the undocked panel.
     If it is minimised, right-click on the toolstrip and restore it.

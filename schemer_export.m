@@ -43,7 +43,7 @@
 %   because users loading your exported color scheme may want syntax
 %   options highlighted which you are not currently using. Consequently,
 %   when designing a color scheme, it is advisable to set colours for all
-%   possisble MATLAB colour settings, even if you don't usually use them.
+%   possible MATLAB colour settings, even if you don't usually use them.
 %   By default, SCHEMER_IMPORT will not import boolean settings, so users
 %   will keep their syntax options enabled or disabled as they prefer even
 %   after importing your color scheme.
@@ -76,7 +76,7 @@
 %   IMPORTANT NOTE:
 %   You must have, at any point since installing MATLAB, visited the
 %   Color, Color>Programming Tools and Editor/Debugger>Display panes of
-%   the Preferences diaglogue within MATLAB and then clicked OK in order
+%   the Preferences dialogue within MATLAB and then clicked OK in order
 %   for all the settings to be exported correctly. You will obviously have
 %   done this for any settings you have changed but, for example, you may
 %   have left the Editor/Debugger>Display settings unchanged. If this
